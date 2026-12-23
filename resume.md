@@ -28,6 +28,7 @@ A Data Scientist with multidisciplinary background and experience in central ban
 **AI Research Scientist** | Predictive Systems Inc (PSI) – Pasig City, Manila, Philippines
 *February 2026 – Present*
 * PSI builds AI-first products and solutions that empower businesses and transform industries. One of its products is Better-Ed – a voice-enabled, AI-powered educational platform that assesses student knowledge through natural conversation [better-ed.ai](https://better-ed.ai).
+* Investigated the use of Decision Models (DMs) for Automatic Short Answer Grading. We report that DMs show accuracy comparable to Large Language Models but at one-tenth inference latency. Our findings demonstrate the use of DMs with careful rubric design for fast and scalable automated short answer graders particularly for conversational assessment (see arXiv paper, doi.org/10.48550/arXiv.2612.36396).
 * Developed Machine-learning and Transformer-based classifiers to assess pedagogical alignment (Bloom Taxonomy and English Level proficiency) of AI-assisted generated questions. Pre-trained Bloom classifiers perform poorly on AI-assisted questions, but text-splicing and model retraining improves classification performance to F1-score = 0.87.
 
 **Bank Economist** | Bangko Sentral ng Pilipinas (BSP) – Manila, Philippines
